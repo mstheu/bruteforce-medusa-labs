@@ -25,7 +25,7 @@ Simular ataques de força bruta em serviços vulneráveis, utilizando a ferramen
 | IP do Kali | `192.168.X.X` |
 | IP do Metasploitable | `192.168.X.X` |
 
-![topologia da rede - adicionar print aqui]()
+
 
 ---
 
