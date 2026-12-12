@@ -59,7 +59,7 @@ admin123
 medusa -h 192.168.56.101 -U user -P pass -M ftp
 ```
 
-![Resultado do ataque de força bruta em FTP](images/ftp_result.png)
+<img width="690" height="380" alt="ftp_result" src="https://github.com/user-attachments/assets/f88d99b4-d132-451f-a120-570fd25ab0ec" />
 
 **Resultado:**
 
@@ -79,7 +79,7 @@ medusa -h 192.168.56.101 -u admin -P pass -M web-form \
   -m DENY-SIGNAL:"login failed"
 ```
 
-![Resultado do ataque automatizado no formulário de login do DVWA](images/dvwa_result.png)
+<img width="1261" height="149" alt="dvwa_result" src="https://github.com/user-attachments/assets/e6c4ee92-8194-4fdf-a30a-35f83f672fbb" />
 
 **Resultado:**
 
@@ -99,7 +99,7 @@ nxc smb 192.168.56.101 -u user -p pass --continue-on-success
 
 > Para esse teste foi utilizado o **NetExec (nxc)**, alternativa moderna ao antigo CrackMapExec, que facilita o password spraying em SMB listando todas as combinações testadas e marcando as válidas com `[+]`.
 
-![Resultado do password spraying em SMB](images/smb_result.png)
+<img width="1247" height="317" alt="smb_result" src="https://github.com/user-attachments/assets/52656c1c-46e1-4b58-8f86-de4285dd611e" />
 
 **Resultado:**
 
@@ -121,7 +121,6 @@ A ferramenta testou cada usuário da lista contra cada senha da lista (spraying)
 | DVWA (web-form) | admin | 123456 | ✅ Encontrada pelo Medusa |
 | SMB | msfadmin | msfadmin | ✅ Encontrada pelo NetExec |
 
-*(Opcional: se quiser reforçar a documentação, faça o login manual em cada serviço com essas credenciais — ex: `ftp 192.168.56.101`, acessar o DVWA pelo navegador, e `nxc smb 192.168.56.101 -u msfadmin -p msfadmin` — e adicione um print de cada acesso confirmado.)*
 
 ---
 
@@ -143,7 +142,6 @@ Os três testes mostraram como senhas fracas e padronizadas comprometem rapidame
 
 O teste de SMB também mostrou um detalhe interessante: o host aceitava **SMBv1** e **Null Authentication**, duas configurações consideradas inseguras por padrão em ambientes atuais, o que amplia a superfície de ataque além da própria senha fraca.
 
-*(Edite este parágrafo com suas próprias impressões: o que mais chamou sua atenção, dificuldades que teve configurando o ambiente, etc.)*
 
 ---
 
